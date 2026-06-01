@@ -1,0 +1,95 @@
+{
+  "date": "2026-06-01",
+  "comparison_date": "2026-05-31",
+  "active_users": {
+    "today": 1284,
+    "yesterday": 1198,
+    "change_percent": 7.18
+  },
+  "new_signups": {
+    "today": 47,
+    "yesterday": 39,
+    "change_percent": 20.51
+  },
+  "trial_to_paid_conversions": {
+    "today": 8,
+    "yesterday": 5,
+    "change_percent": 60.0
+  },
+  "revenue": {
+    "mrr_added_usd": 1742,
+    "yesterday_mrr_added_usd": 1125,
+    "change_percent": 54.84
+  },
+  "workflow_executions": {
+    "today": 52381,
+    "yesterday": 48742,
+    "change_percent": 7.47
+  },
+  "ai_calls": {
+    "today": 182964,
+    "yesterday": 169322,
+    "change_percent": 8.06
+  },
+  "reality_check": {
+    "sessions": 216,
+    "yesterday_sessions": 183,
+    "change_percent": 18.03,
+    "average_score": 82.4
+  },
+  "top_used_features": [
+    {
+      "feature": "Workflow Builder",
+      "usage_count": 4312,
+      "change_percent": 12.4
+    },
+    {
+      "feature": "AI Agent",
+      "usage_count": 2874,
+      "change_percent": 8.1
+    },
+    {
+      "feature": "Knowledge Base",
+      "usage_count": 1935,
+      "change_percent": 5.7
+    },
+    {
+      "feature": "WhatsApp Automation",
+      "usage_count": 1542,
+      "change_percent": 15.2
+    },
+    {
+      "feature": "Human in the Loop",
+      "usage_count": 984,
+      "change_percent": -3.8
+    }
+  ],
+  "top_customers_by_usage": [
+    {
+      "company": "Acme Ventures",
+      "workflow_executions": 8243
+    },
+    {
+      "company": "TechNova",
+      "workflow_executions": 6352
+    },
+    {
+      "company": "Growth Labs",
+      "workflow_executions": 5197
+    }
+  ],
+  "alerts": [
+    {
+      "severity": "positive",
+      "message": "Trial-to-paid conversions increased by 60% compared to yesterday."
+    },
+    {
+      "severity": "positive",
+      "message": "Reality Check usage reached its highest level in the last 14 days."
+    },
+    {
+      "severity": "warning",
+      "message": "Human in the Loop usage decreased by 3.8% day-over-day."
+    }
+  ]
+}
