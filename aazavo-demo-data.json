@@ -1,0 +1,69 @@
+{
+  "date": "2026-07-01",
+  "members": {
+    "newMembers": 42,
+    "activeMembers": 6842,
+    "inactiveMembers": 1189,
+    "profileCompletion": 87
+  },
+  "listings": {
+    "newListings": 156,
+    "activeListings": 1845,
+    "expiredListings": 39,
+    "duplicateListings": 12
+  },
+  "opportunities": {
+    "newOpportunities": 97,
+    "activeOpportunities": 286,
+    "closedOpportunities": 31,
+    "conversionRate": 31.9
+  },
+  "deals": {
+    "completedDeals": 18,
+    "pendingDeals": 54,
+    "dealValue": 128500000,
+    "averageDealValue": 7138889
+  },
+  "enquiries": {
+    "newEnquiries": 243,
+    "resolved": 198,
+    "pending": 45,
+    "responseRate": 81.5
+  },
+  "communication": {
+    "whatsappMessages": 842,
+    "emailsSent": 365,
+    "replyRate": 64,
+    "followupsPending": 38
+  },
+  "topCategories": [
+    {
+      "category": "Mobile Phones",
+      "listings": 48
+    },
+    {
+      "category": "Laptops",
+      "listings": 31
+    },
+    {
+      "category": "Accessories",
+      "listings": 24
+    },
+    {
+      "category": "Tablets",
+      "listings": 19
+    }
+  ],
+  "topCountries": [
+    "India",
+    "UAE",
+    "Hong Kong",
+    "Singapore",
+    "USA"
+  ],
+  "operations": {
+    "pendingKYC": 14,
+    "supportTickets": 23,
+    "rmPendingFollowups": 29
+  }
+}
